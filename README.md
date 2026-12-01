@@ -42,6 +42,28 @@ This repository contains two packages:
    the [packages/brickwright README](packages/brickwright/README.md).
 3. Have fun!
 
+## Use it in Claude (no setup)
+
+BrickWright is also packaged as a **skill** you can upload to Claude: describe a build in chat
+and get back an `.ldr` file, with no clone, no API key, and no GPU.
+
+1. Download `brickwright-skill.zip` from the
+   [latest release](https://github.com/AvaLovelace1/brickwright/releases/latest).
+2. In Claude, turn on **Settings → Capabilities → Create and edit files**.
+3. Go to **Settings → Customize → Add → Upload skill**, choose the zip, and select **Add skill**.
+4. Start a chat with `/brickwright` and describe what you want, for example
+   *"a small red lighthouse on a grey rocky base, about 10 studs tall"*.
+
+Claude writes the build, checks it for interpenetrating parts, unsupported parts, and
+connectivity, renders a preview to look at, and hands you an `.ldr` to open in
+[BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) (File → Import → LDraw) or
+preview at [the LDraw model viewer](https://library.ldraw.org/model-viewer).
+
+The skill installs its SDK from PyPI the first time it runs, so it needs a sandbox with package
+access. That works in Claude today. **ChatGPT is not supported yet**: its skill sandbox resolves no
+package index, so the install fails there. Following that in
+[issue tracker](https://github.com/AvaLovelace1/brickwright/issues).
+
 ## Development
 
 Contributing? Make sure to run tests, lint, format, and type-check before submitting a PR:
