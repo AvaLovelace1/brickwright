@@ -60,9 +60,7 @@ connectivity, renders a preview to look at, and hands you an `.ldr` to open in
 preview at [the LDraw model viewer](https://library.ldraw.org/model-viewer).
 
 The skill installs its SDK from PyPI the first time it runs, so it needs a sandbox with package
-access. That works in Claude today. **ChatGPT is not supported yet**: its skill sandbox resolves no
-package index, so the install fails there. Following that in
-[issue tracker](https://github.com/AvaLovelace1/brickwright/issues).
+access.
 
 ## Development
 
