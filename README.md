@@ -42,7 +42,7 @@ This repository contains two packages:
    the [packages/brickwright README](packages/brickwright/README.md).
 3. Have fun!
 
-## Use it in Claude (no setup)
+## Use it in Claude (easy setup)
 
 BrickWright is also packaged as a **skill** you can upload to Claude: describe a build in chat
 and get back an `.ldr` file, with no clone, no API key, and no GPU.
